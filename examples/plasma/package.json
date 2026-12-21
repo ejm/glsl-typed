@@ -1,0 +1,14 @@
+{
+  "name": "glsl-typed-example-plasma",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit --runExternalCode",
+    "typecheck:errors": "node scripts/check-errors.mjs"
+  },
+  "dependencies": {
+    "glsl-typed": "*"
+  }
+}

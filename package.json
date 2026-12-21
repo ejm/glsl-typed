@@ -1,0 +1,31 @@
+{
+  "name": "glsl-typed-workspace",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "build:lib": "npm run build -w glsl-typed",
+    "test": "npm test -w glsl-typed",
+    "test:watch": "npm run test:watch -w glsl-typed",
+    "typecheck:lib": "npm run typecheck -w glsl-typed",
+    "typecheck": "npm run build:lib && npm run typecheck -w glsl-typed-example-plasma",
+    "typecheck:errors": "npm run build:lib && npm run typecheck:errors -w glsl-typed-example-plasma",
+    "dev": "npm run build:lib && npm run dev -w glsl-typed-example-plasma",
+    "build": "npm run build:lib && npm run build -w glsl-typed-example-plasma",
+    "check": "npm run format:check && npm run lint && npm run typecheck:lib && npm test && npm run typecheck && npm run typecheck:errors",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "typescript": "7.1.2",
+    "vite": "^7.0.0",
+    "vitest": "^5.1.2"
+  }
+}
