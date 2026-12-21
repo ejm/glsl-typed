@@ -10,7 +10,7 @@
     "vite",
     "webgl"
   ],
-  "homepage": "https://github.com/ejm/glsl-typed/tree/main/packages/glsl-typed#readme",
+  "homepage": "https://github.com/ejm/glsl-typed#readme",
   "bugs": "https://github.com/ejm/glsl-typed/issues",
   "license": "MIT",
   "author": "Evan Markowitz",
@@ -47,7 +47,7 @@
     "test": "vitest run",
     "pretest:watch": "npm run build",
     "test:watch": "vitest",
-    "prepack": "npm run clean && npm test"
+    "prepack": "cp ../../README.md ../../LICENSE . && npm run clean && npm test"
   },
   "peerDependencies": {
     "typescript": ">=7.1.0",

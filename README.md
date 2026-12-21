@@ -19,7 +19,7 @@ program.set({ uTimee: 1 }); // error: did you mean 'uTime'?
 
 ## Inspiration
 
-TypeScript just released [Content Mappers](<(https://www.typescriptlang.org/docs/handbook/content-mappers/introduction.html)>), which allow third-party programs to provide TypeScript types for different file types. Colin McDonnell wrote [a great explainer](https://colinhacks.com/essays/typescript-content-mappers) that showcases using these for formats like `.sql` and `.graphql`
+TypeScript just released [Content Mappers](https://www.typescriptlang.org/docs/handbook/content-mappers/introduction.html), which allow third-party programs to provide TypeScript types for different file types. Colin McDonnell wrote [a great explainer](https://colinhacks.com/essays/typescript-content-mappers) that showcases using these for formats like `.sql` and `.graphql`
 
 While most people do WebGL graphics using third party libraries like [three.js](https://threejs.org/), it seemed like Content Mappers could be useful for enabling developers to treat GLSL programs like any other TypeScript module, complete with typing information for attributes and uniforms
 
