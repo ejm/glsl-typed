@@ -42,4 +42,4 @@ jobs:
             *-*) tag=next ;;
             *) tag=latest ;;
           esac
-          npm publish -w glsl-typed --tag "$tag"
+          npm stage publish -w glsl-typed --tag "$tag"
